@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application>
+        <!-- Jetpack App Startup：零代码自动初始化 FlexKVSDK -->
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            android:exported="false"
+            tools:node="merge">
+            <meta-data
+                android:name="com.jack.flexkv.init.FlexKvInitializer"
+                android:value="androidx.startup" />
+        </provider>
+
+        <!-- 跨进程 IPC ContentProvider：严禁导出，仅限应用内部进程通信 -->
+        <provider
+            android:name="com.jack.flexkv.ipc.KvIpcProvider"
+            android:authorities="${applicationId}.flexkv.provider"
+            android:exported="false" />
+    </application>
+
+</manifest>

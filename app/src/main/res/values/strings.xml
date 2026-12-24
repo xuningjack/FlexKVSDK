@@ -1,3 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">CustomSp</string>
+    <string name="app_name">FlexKVSDK</string>
+    <string name="demo_subtitle">100% 纯 Kotlin 可插拔高性能键值存储 SDK（默认 FastKV 引擎）</string>
+    <string name="btn_increment">属性委托 &amp; Flow 计数 +1</string>
+    <string name="btn_save_models">写入对象与列表模型</string>
+    <string name="btn_ipc_test">跨进程 IPC 读写测试</string>
+    <string name="btn_benchmark">运行 1000 次读写基准测试</string>
+    <string name="btn_clear">清空演示数据</string>
 </resources>

@@ -1,0 +1,37 @@
+[versions]
+androidCompileSdk = "36"
+androidTargetSdk = "36"
+androidMinSdk = "24"
+agp = "9.5.3"
+kotlin = "2.2.10"
+kotlinxCoroutines = "1.10.2"
+kotlinxSerializationJson = "1.9.0"
+fastkv = "3.0.1"
+androidxAnnotation = "1.9.1"
+androidxStartup = "1.2.0"
+androidxCoreKtx = "1.10.1"
+androidxAppcompat = "1.7.1"
+androidxActivityKtx = "1.10.1"
+androidxLifecycle = "2.9.4"
+material = "1.12.0"
+junit = "4.13.2"
+
+[libraries]
+fastkv = { group = "io.github.billywei01", name = "fastkv", version.ref = "fastkv" }
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinxCoroutines" }
+kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "kotlinxCoroutines" }
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
+androidx-annotation = { group = "androidx.annotation", name = "annotation", version.ref = "androidxAnnotation" }
+androidx-startup-runtime = { group = "androidx.startup", name = "startup-runtime", version.ref = "androidxStartup" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "androidxCoreKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "androidxAppcompat" }
+androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "androidxActivityKtx" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "androidxLifecycle" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
